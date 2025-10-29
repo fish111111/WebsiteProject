@@ -1,0 +1,53 @@
+<!DOCTYPE html>
+<html>
+	<head>
+		<link rel="stylesheet" href="https://maxcdn.bootstrapcdn.com/bootstrap/3.4.1/css/bootstrap.min.css">
+  		<script src="https://ajax.googleapis.com/ajax/libs/jquery/3.7.1/jquery.min.js"></script>
+  		<script src="https://maxcdn.bootstrapcdn.com/bootstrap/3.4.1/js/bootstrap.min.js"></script>
+		<script src = "https://ajax.googleapis.com/ajax/libs/jquery/3.4.1/jquery.min.js"> </script>
+        <link rel="stylesheet" href = "style.css">
+		<style>
+		</style>
+	</head>
+
+	<body>
+	<nav id="Nav">
+    <div class="logo">☰ Navigate</div>
+    	<ul class="nav-links">
+			<li><a href="index.html">Home</a></li>
+			<li><a href="Boards.html">Boards</a></li>
+			<li><a href="Clothes.html">Clothes</a></li>
+			<li><a href="About.html">About Us</a></li>
+			<li><a href="Explain.html">Explain</a></li>
+    	</ul>
+	</nav>
+        <main>
+			<div class="container text-center">
+                <div class="jumbotron">
+                    <h1>About Us</h1>
+                </div>
+            </div>
+			<div class="panel">
+			<p>I put the plan into play. I used my ideas made in previous documents to make this website. I used the Design notes from the video to decide how to design my website and used the user stories that I wrote to get more close to the buyers.</p>
+			</div>
+            
+        </main>
+		<footer>Footer</footer>
+    	<script>
+    let isExpanded = false;
+
+    $("nav").click(function () {
+        if (!isExpanded) {
+            $("#Nav").animate({ "height": "200px" }, "fast", function () {
+                $(".nav-links").fadeIn("fast");
+            });
+        } else {
+            $(".nav-links").fadeOut("fast", function () {
+                $("#Nav").animate({ "height": "40px" }, "fast");
+            });
+        }
+        isExpanded = !isExpanded;
+    });
+    	</script>
+	</body>
+</html>

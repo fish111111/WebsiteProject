@@ -1,0 +1,84 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <title>Boards - Deadlock Skate & Wear Shop</title>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  
+  <link rel="stylesheet" href="https://maxcdn.bootstrapcdn.com/bootstrap/3.4.1/css/bootstrap.min.css">
+  <script src="https://ajax.googleapis.com/ajax/libs/jquery/3.7.1/jquery.min.js"></script>
+  <script src="https://maxcdn.bootstrapcdn.com/bootstrap/3.4.1/js/bootstrap.min.js"></script>
+  <link rel="stylesheet" href = "style.css">
+</head>
+
+<body>
+
+<nav id="Nav">
+  <div class="logo">☰ Navigate</div>
+  <ul class="nav-links">
+    <li><a href="index.html">Home</a></li>
+    <li><a href="Boards.html">Boards</a></li>
+    <li><a href="Clothes.html">Clothes</a></li>
+    <li><a href="About.html">About Us</a></li>
+    <li><a href="Explain.html">Explain</a></li>
+  </ul>
+</nav>
+            <div class="container text-center">
+                <div class="jumbotron">
+                    <h1>Clothes</h1>
+                </div>
+            </div>
+
+  <div class="row">
+    <div class="col-sm-4">
+      <div class="panel panel-primary">
+        <div class="panel-heading text-center">Basic Denim W/ no embroidery</div>
+        <div class="panel-body"><img src="Pants1.png" class="img-responsive" style="width:100%" alt="Image"></div>
+        <div class="panel-footer text-center">$80.00</div>
+      </div>
+    </div>
+    <div class="col-sm-4">
+      <div class="panel panel-primary">
+        <div class="panel-heading text-center">Basic Denim W/ embroidery</div>
+        <div class="panel-body"><img src="pants2.png" class="img-responsive" style="width:100%" alt="Image"></div>
+        <div class="panel-footer text-center">$100.00</div>
+      </div>
+    </div>
+    <div class="col-sm-4">
+      <div class="panel panel-primary">
+        <div class="panel-heading text-center">Coming Soon</div>
+        <div class="panel-body"><img src="dog.jpg" class="img-responsive" style="width:100%" alt="Image"></div>
+        <div class="panel-footer text-center">N/A</div>
+      </div>
+    </div>
+  </div>
+</div><br>
+
+
+<footer class="container-fluid text-center">
+  <p>Online Store Copyright</p>  
+  <form class="form-inline">Get deals:
+    <input type="email" class="form-control" size="50" placeholder="Email Address">
+    <button type="button" class="btn btn-danger">Sign Up</button>
+  </form>
+</footer>
+
+<script>
+  let isExpanded = false;
+
+  $("nav").click(function () {
+    if (!isExpanded) {
+      $("#Nav").animate({ "height": "200px" }, "fast", function () {
+        $(".nav-links").fadeIn("fast");
+      });
+    } else {
+      $(".nav-links").fadeOut("fast", function () {
+        $("#Nav").animate({ "height": "40px" }, "fast");
+      });
+    }
+    isExpanded = !isExpanded;
+  });
+</script>
+
+</body>
+</html>

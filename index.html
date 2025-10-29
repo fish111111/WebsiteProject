@@ -1,0 +1,55 @@
+<!DOCTYPE html>
+<html>
+	<head>
+        <link rel="stylesheet" href="https://maxcdn.bootstrapcdn.com/bootstrap/3.4.1/css/bootstrap.min.css">
+        <script src="https://ajax.googleapis.com/ajax/libs/jquery/3.7.1/jquery.min.js"></script>
+        <script src="https://maxcdn.bootstrapcdn.com/bootstrap/3.4.1/js/bootstrap.min.js"></script>
+		<script src="https://ajax.googleapis.com/ajax/libs/jquery/3.4.1/jquery.min.js"></script>
+        <link rel="stylesheet" href="style.css">
+		<style>
+		</style>
+	</head>
+
+	<body>
+		<nav id="Nav">
+			<div class="logo">☰ Navigate</div>
+	    	<ul class="nav-links">
+				<li><a href="index.html">Home</a></li>
+				<li><a href="Boards.html">Boards</a></li>
+				<li><a href="Clothes.html">Clothes</a></li>
+				<li><a href="About.html">About Us</a></li>
+				<li><a href="Explain.html">Explain</a></li>
+	    	</ul>
+		</nav>
+
+        <main>
+            <div class="container">
+                <div class="jumbotron">
+                    <h1>Deadlock Skate & Wear Shop</h1>
+                </div>
+            </div>
+			<div class="panel">
+				<p>At Deadlock we want to give you the best Clothing and Decks. You tired of ripping your shirts and pants while also snapping expensive boards? We want to give you clothes that don’t do that and boards that’ll last. Decks at a cheaper price as low as $45. Embroidered baggy, triple stitched jeans for $90. We also want to give back to kids in the struggle and raise awareness through adopting a skater program we are making, with this we will make a small part of every purchase go to a skater in need. Some possible constraints are the small number of workers trying to get those clothes and boards out there in time with low budget pay, being $11 dollars a hour, so if you need a job call 1-800-543-LOCK to help with product manufacturing and to get paid. As a thirty-four-year-old skater, I want to get some good clothes while also helping little kids with getting a start. As a wood worker I need a job and cutting skateboards could be perfect for me. I like that I can get a board even though I’m just a kid from a poor family. I’m a girl who goes to college and I like to sew, and these pants seem like a good way to get some money. As a user I want to be able to have these clothes and cool skateboards to have at any time.</p>
+			</div>
+        </main>
+
+		<footer>Footer</footer>
+
+    	<script>
+        let isExpanded = false;
+
+        $("nav").click(function () {
+            if (!isExpanded) {
+                $("#Nav").animate({ "height": "200px" }, "fast", function () {
+                    $(".nav-links").fadeIn("fast");
+                });
+            } else {
+                $(".nav-links").fadeOut("fast", function () {
+                    $("#Nav").animate({ "height": "40px" }, "fast");
+                });
+            }
+            isExpanded = !isExpanded;
+        });
+    	</script>
+	</body>
+</html>
